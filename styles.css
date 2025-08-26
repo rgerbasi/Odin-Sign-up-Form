@@ -1,6 +1,7 @@
-html {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
-  font-size: 16px;
 }
 
 *, *:before, *:after {
@@ -19,14 +20,24 @@ ol, ul {
 
 img {
   max-width: 100%;
+  display: block;
   height: auto;
 }
 
 input, button, textarea, select {
   font: inherit;
 }
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
 /* after reset */
 
 body {
     display: flex;
+}
+
+section.left {
+  background-image: url('./assets/halie-west-25xggax4bSA-unsplash.jpg');
 }
