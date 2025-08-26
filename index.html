@@ -8,32 +8,62 @@
 </head>
 <body>
     
-    <section class="left">
-        <div>
-            <img src="./assets/odin-lined.png" alt="Odin Project logo" height="508" width="380">
-        </div>
-        logo
-        <p>Photo by <a href="https://unsplash.com/@haliewestphoto">Halie West</a> on <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA" target="_blank" rel="noopener">Unsplash</a></p>
-    </section>
+    <div class="content">
+        <section class="left">
+            <div>
+                <img src="./assets/odin-lined.png" alt="Odin Project logo" height="508" width="380">
+                <h1>ODIN</h1>
+            </div>
+            logo
+            <p>Photo by <a href="https://unsplash.com/@haliewestphoto">Halie West</a> on <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA" target="_blank" rel="noopener">Unsplash</a></p>
+        </section>
+        <section class="right">
+            <div>
+                <h2>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up <em>now</em> to get started.</h2>
+                <h2>You <em>know</em> you want to.</h2>
+            </div>
+            <div class="form container">
 
-    <section class="right">
-        <div>
-            <h1>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up <em>now</em> to get started.</h1>
-            <h1>You <em>know</em> you want to.</h1>
-        </div>
+                <h2>Lets's do this!</h2>
+                <form action="" method="POST">
 
-        <div>
-            <h2>Lets's do this!</h2>
-            <form>
+                    <label for="first">
+                        FIRST NAME
+                    <input type="text" id="first" name="first_name" placeholder="Thor"  required>
+                    </label>
+                    
+                    <label for="last">
+                        LAST NAME
+                        <input type="text" name="last" id="last" placeholder="Odinson" required>
+                    </label>
 
-            </form>
-        </div>
+                    <label for="email">
+                        EMAIL
+                        <input type="email" name="email" id="email">
+                    </label>
 
-        <div>
-            <button>Create Account</button>
-            <p>Already have an account? <a>Log in</a></p>
-        </div>
-    </section>
+                    <label for="phone">
+                        PHONE NUMBER
+                        <input type="tel" name="phone" id="phone">
+                    </label>
+
+                    <label for="password">
+                        PASSWORD
+                        <input type="password" name="password" id="password">
+                    </label>
+
+                    <label for="confirm">
+                        CONFIRM PASSWORD
+                        <input type="password" name="confirm" id="confirm">
+                    </label>
+                </form>
+            </div>
+            <div>
+                <button>Create Account</button>
+                <p>Already have an account? <a>Log in</a></p>
+            </div>
+        </section>
+    </div>
 
 </body>
 </html>

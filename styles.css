@@ -34,8 +34,9 @@ body {
 
 /* after reset */
 
-body {
-    display: flex;
+.content {
+  display: flex;
+  min-height: inherit;
 }
 
 section.left {
