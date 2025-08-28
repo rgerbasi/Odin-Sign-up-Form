@@ -1,3 +1,13 @@
+@font-face {
+    font-family: 'Norse';
+    src: url('/.assets/fonts/Norse-Bold.woff2') format('woff2'),
+        url('./assets/fonts/Norse-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* css reset */
 *,
 *::before,
 *::after {
@@ -34,13 +44,15 @@ body {
 
 /* after reset */
 
+
 .content {
   display: flex;
   height: 100vh;
+  font-size: clamp(14px, 1vw + 0.5rem, 24px);
 }
 
 section.left {
-  background-image: url('./assets/halie-west-25xggax4bSA-unsplash.jpg');
+  background-image: url('./assets/images/halie-west-25xggax4bSA-unsplash.jpg');
   background-size: cover;
   background-repeat: no-repeat;
   flex: 0 0 35%;
@@ -58,24 +70,25 @@ section.right {
 div.logo {
   display: flex;
   justify-content: center;
-  height: 15vh;
-  padding: 5%;
-  margin-top: 45%;
+
+  padding: 2.5rem;
+  margin-top: 10rem;
   background-color: rgba(0, 0, 0, 0.445);
 }
 div.logo > img {
   flex: none;
   height: auto;
-  width: 15vh;
+  width: 6rem;
 }
 div.logo > h1 {
   align-self: center;
-  font-size: 3rem;
+  font-family: "Norse", serif;
+  font-size: clamp(10vh, 3rem + 1vw, 50px);
   color: white;
 }
 section.left > p {
   color: white;
-  margin-bottom: 2.5%;
+  margin-bottom: 2rem;
   align-self: center;
 }
 section.left a {
