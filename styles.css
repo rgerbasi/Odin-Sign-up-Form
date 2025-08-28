@@ -36,9 +36,48 @@ body {
 
 .content {
   display: flex;
-  min-height: inherit;
+  height: 100vh;
 }
 
 section.left {
   background-image: url('./assets/halie-west-25xggax4bSA-unsplash.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  flex: 0 0 35%;
+
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: space-between;
+  
+}  
+
+section.right {
+  flex: 0 0 65%;
+}
+
+div.logo {
+  display: flex;
+  justify-content: center;
+  height: 15vh;
+  padding: 5%;
+  margin-top: 45%;
+  background-color: rgba(0, 0, 0, 0.445);
+}
+div.logo > img {
+  flex: none;
+  height: auto;
+  width: 15vh;
+}
+div.logo > h1 {
+  align-self: center;
+  font-size: 3rem;
+  color: white;
+}
+section.left > p {
+  color: white;
+  margin-bottom: 2.5%;
+  align-self: center;
+}
+section.left a {
+  color: white;
 }
