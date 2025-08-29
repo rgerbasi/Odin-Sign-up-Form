@@ -44,11 +44,18 @@ body {
 
 /* after reset */
 
+:root {
+  --left-margin: 3rem;
+  --green-color: #596D48;
+  --input-border: #E5E7EB;
+  --box-shadow: 0 5px 5px rgb(177, 177, 177);
+}
 
 .content {
   display: flex;
   height: 100vh;
-  font-size: clamp(14px, 1vw + 0.5rem, 24px);
+  font-size: clamp(14px, 1vw + 0.5rem, 20px);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
 section.left {
@@ -65,13 +72,14 @@ section.left {
 
 section.right {
   flex: 0 0 65%;
+  background-color: rgb(247, 247, 247);
 }
 
 div.logo {
   display: flex;
   justify-content: center;
 
-  padding: 2.5rem;
+  padding: 1.5rem 0;
   margin-top: 10rem;
   background-color: rgba(0, 0, 0, 0.445);
 }
@@ -93,4 +101,77 @@ section.left > p {
 }
 section.left a {
   color: white;
+}
+
+.quote {
+  margin-top: 5rem;
+  margin-right: 2rem;
+  max-width: 78ch;
+  line-height: 1;
+
+}
+.quote > h2 {
+  margin-top: 1rem;
+  
+}
+
+.quote,
+.account {
+  margin-left: var(--left-margin);
+}
+
+div.white {
+  margin-top: 5rem;
+  padding: 1rem 0 2.5rem var(--left-margin);
+  background-color: white;
+  box-shadow: var(--box-shadow);
+ 
+}
+
+form {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 2rem;
+}
+label {
+  flex: 0 0 40%;
+  display: flex;
+  flex-flow: column nowrap;
+
+  font-size: 1.25rem;
+  color: rgb(49, 49, 49);
+}
+input {
+  border-color: var(--input-border);
+  border-radius: 0.25rem;
+}
+input:focus {
+  border-color: rgb(142, 187, 255);
+}
+input:invalid:not(:placeholder-shown) {
+  border-color: red;
+}
+
+div.account {
+  margin-top: 2.5rem;
+}
+
+div.account > button {
+  padding: 1rem 4rem;
+  color: white;
+
+  border-radius: 0.9rem;
+  border: none;
+  box-shadow: var(--box-shadow);
+  background-color: var(--green-color);
+  
+}
+
+div.account > p {
+  margin-top: 2rem;
+}
+
+div.account a {
+  color:var(--green-color);
+  text-decoration: none;
 }
